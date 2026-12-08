@@ -1,0 +1,5 @@
+Metric,Original Dataset,Ideal Value
+Privileged Favorable Rate,0.7283950617283951,
+Unprivileged Favorable Rate,0.5789473684210527,
+Statistical Parity Difference,-0.14944769330734242,0.0
+Disparate Impact Ratio,0.7948260481712757,1.0

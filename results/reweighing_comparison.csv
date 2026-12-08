@@ -1,0 +1,5 @@
+Metric,Original Training Data,Mitigated Training Data
+Privileged Favorable Rate,0.7298245614035088,0.7028571428571427
+Unprivileged Favorable Rate,0.5846153846153846,0.7028571428571428
+Statistical Parity Difference,-0.14520917678812417,1.1102230246251565e-16
+Disparate Impact Ratio,0.8010355029585798,1.0000000000000002
